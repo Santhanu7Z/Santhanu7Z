@@ -70,11 +70,16 @@ My work is centered around **real-world clinical constraints**, not just model p
 - Speech Processing & NLP
 - Multimodal Learning
 
-**Tools & Frameworks:**
-- PyTorch, TensorFlow
-- Scikit-learn
-- FastAPI
-- LaTeX
+## 🛠️ Technical Stack
+
+**Core (What I actually use in research):**  
+[![Core](https://skillicons.dev/icons?i=python,pytorch)](https://skillicons.dev)
+
+**Working Knowledge:**  
+[![Tools](https://skillicons.dev/icons?i=tensorflow,sklearn)](https://skillicons.dev)
+
+**Supporting Tools:**  
+[![Tools](https://skillicons.dev/icons?i=git,github,latex,fastapi)](https://skillicons.dev)
 
 ---
 
